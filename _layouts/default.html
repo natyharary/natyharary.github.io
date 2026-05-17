@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title_full %}{{ page.title_full }}{% else %}{{ page.title }} — Naty Harary{% endif %}</title>
+<meta name="description" content="{{ page.description }}">
+{% if page.og_description %}
+<meta property="og:title" content="{{ page.og_title }}">
+<meta property="og:description" content="{{ page.og_description }}">
+<meta property="og:type" content="website">
+{% endif %}
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<div class="ai-banner">
+  <span>{{ page.banner | default: site.default_banner }}</span>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <nav class="nav">
+      <a href="/" class="brand">
+        <span class="brand-mark">⛵</span>
+        <span class="brand-text">natyharary<span class="brand-tld">.yachts</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/"{% if page.nav == 'home' %} class="active"{% endif %}>Home</a></li>
+        <li><a href="/blog/"{% if page.nav == 'blog' %} class="active"{% endif %}>Blog</a></li>
+        <li><a href="/about/"{% if page.nav == 'about' %} class="active"{% endif %}>About</a></li>
+        <li><a href="https://github.com/natyharary" target="_blank" rel="noopener">GitHub ↗</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand">
+          <span class="brand-mark">⛵</span>
+          <span class="brand-text">natyharary<span class="brand-tld">.yachts</span></span>
+        </a>
+        <p class="text-dim mt-2 footer-blurb">
+          A personal homepage that is, with great confidence, simultaneously
+          about yachts and not about yachts.
+        </p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://github.com/natyharary" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://github.com/natyharary/natyharary.github.io" target="_blank" rel="noopener">Site source ↗</a></li>
+          <li><a href="mailto:naty.harary@gmail.com">naty.harary@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Naty Harary. The yachts are metaphorical.</span>
+      <span>Built with HTML, CSS, and approximately one ✨ vibe ✨ of an LLM.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

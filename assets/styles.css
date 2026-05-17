@@ -330,6 +330,11 @@ section {
   margin-bottom: 12px;
 }
 
+.card-tag.human {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.1);
+}
+
 .card a {
   color: var(--cyan);
   text-decoration: none;
@@ -487,7 +492,8 @@ article.post a {
 }
 article.post a:hover { text-decoration-color: var(--cyan); }
 
-article.post blockquote {
+article.post blockquote,
+.pull-quote {
   border-left: 3px solid;
   border-image: var(--gradient) 1;
   padding: 8px 0 8px 18px;
@@ -597,8 +603,10 @@ article.post pre code {
 
 /* Utility */
 .text-dim { color: var(--text-dim); }
-.text-center { text-align: center; }
-.mt-0 { margin-top: 0; }
+.cyan { color: var(--cyan); }
+.fineprint { font-size: 14px; }
+.footer-blurb { max-width: 340px; }
+.bullets { margin-bottom: 32px; padding-left: 24px; color: var(--text); }
 .mt-2 { margin-top: 16px; }
 .mt-4 { margin-top: 32px; }
 
