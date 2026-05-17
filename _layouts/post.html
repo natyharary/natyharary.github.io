@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="post">
+  <div class="container-narrow">
+    <a href="/blog/" class="back-link">← Back to blog</a>
+
+    <div class="post-meta">
+      <span class="card-tag{% if page.human %} human{% endif %}">{% if page.human %}Human-written{% else %}AI-generated{% endif %}</span>
+      <span>{{ page.date }}</span>
+      <span class="dot">·</span>
+      <span>{{ page.tags }}</span>
+    </div>
+
+    <h1>{{ page.heading }}</h1>
+
+    {{ content }}
+  </div>
+</article>
