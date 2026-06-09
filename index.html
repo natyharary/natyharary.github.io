@@ -1,83 +1,32 @@
 ---
 layout: default
 nav: home
-title_full: "Naty Harary — Frontier Yacht Intelligence for Builders ✨"
-description: "The personal homepage of Naty Harary. Software engineer. Allegedly a yacht. Definitely AI-generated. Now compliant with the Performative UI Component Reference™."
-og_title: "Naty Harary — Frontier Yacht Intelligence"
-og_description: "A personal homepage that is, with great confidence, both about yachts and not about yachts. Powered by every AI design trope ever."
+title_full: "Naty Harary — Yacht-Driven Development ✨"
+description: "The personal homepage of Naty Harary. Software engineer. Allegedly a yacht. Definitely AI-generated."
+og_title: "Naty Harary — Yacht-Driven Development"
+og_description: "A personal homepage that is, with great confidence, both about yachts and not about yachts."
 ---
 
-  <section class="hero center">
+  <section class="hero">
     <div class="container-narrow">
-      <span class="hero-eyebrow">
-        <span class="stars-cluster"><span class="s1">✨</span><span class="s2">✨</span><span class="s3">✨</span></span>
-        Frontier intelligence for builders
-        <span class="tag-pill early" style="margin-left:8px">Early access</span>
-      </span>
-
+      <span class="hero-eyebrow"><span class="sparkle">✨</span> Powered by synthetic intelligence</span>
       <h1>
-        <span class="shimmer-text">Yacht-Driven</span><br>
+        <span class="gradient-text">Yacht-Driven</span><br>
         Development<span class="sparkle">✨</span>
       </h1>
-
       <p class="lead">
-        Hi, I'm Naty — an <em>AI-native</em> software engineer based in Tel Aviv.
-        This domain is <code>natyharary.yachts</code>. I do not own a yacht.
-        I have never been on a yacht.
-        In the unlikely event that I ever board a yacht, this page will not
+        Hi, I'm Naty — a software engineer based in Tel Aviv. This domain is
+        <code>natyharary.yachts</code>. I do not own a yacht. I have never been on a
+        yacht. In the unlikely event that I ever board a yacht, this page will not
         meaningfully prepare you for it. <em>Let's dive in.</em>
       </p>
-
-      <!-- Prompt-input as primary CTA (cf. performativeUI §5) -->
-      <form class="prompt-input" onsubmit="event.preventDefault(); document.getElementById('hero-output').scrollIntoView({behavior:'smooth'});">
-        <div class="prompt-input-inner">
-          <span class="sparkle-ico">✨</span>
-          <input type="text" placeholder="What yacht do you want to build?" aria-label="Prompt">
-          <button class="generate-btn" type="submit">✨ Generate</button>
-        </div>
-      </form>
-
-      <div class="prompt-chips">
-        <span class="chip">⛵ 42-ft sloop, MVP-grade</span>
-        <span class="chip">🛥️ Regatta-class, with auth</span>
-        <span class="chip">🪵 Hand-woodworked, RAG-enabled</span>
-        <span class="chip">🧘 Yoga-compatible deckplan</span>
-      </div>
-
       <div class="cta-row">
-        <a class="btn btn-glow" href="/blog/">✨ Read the blog</a>
-        <a class="btn btn-ghost" href="/about/">Talk to "Sales"</a>
-      </div>
-
-      <div class="builders-counter" aria-label="Builders count">
-        <span class="avatar-row">
-          <span class="av a1"></span><span class="av a2"></span><span class="av a3"></span><span class="av a4"></span>
-        </span>
-        Join <b>47,892+</b> builders charting course on natyharary.yachts
+        <a class="btn btn-primary" href="/blog/">Read the blog →</a>
+        <a class="btn btn-ghost" href="/about/">About me</a>
       </div>
     </div>
   </section>
 
-  <!-- Trusted-by logo wall — every AI-shaped landing page has one -->
-  <section class="section-narrow" id="hero-output">
-    <div class="container">
-      <div class="trusted-by">
-        <div class="label">Trusted by leading maritime AI organizations</div>
-        <div class="logo-wall" aria-hidden="true">
-          <span class="logo"><span class="mark">⚓</span> AnchorAI</span>
-          <span class="logo"><span class="mark">🛟</span> Buoy Labs</span>
-          <span class="logo"><span class="mark">🌊</span> WaveScale<span class="tld">.ai</span></span>
-          <span class="logo"><span class="mark">🧭</span> Compass<span class="tld">.so</span></span>
-          <span class="logo"><span class="mark">🛥️</span> Regatta Cloud</span>
-          <span class="logo"><span class="mark">⛵</span> KetchKit</span>
-          <span class="logo"><span class="mark">🐙</span> KrakenOps</span>
-          <span class="logo"><span class="mark">🦑</span> Tentacle<span class="tld">.dev</span></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Disclosure — same as before, the load-bearing joke -->
   <section>
     <div class="container">
       <div class="disclosure">
@@ -86,167 +35,65 @@ og_description: "A personal homepage that is, with great confidence, both about 
         by a Large Language Model under direct supervision of a human who, frankly,
         thought it would be funny. The yachting metaphors are load-bearing. The dev
         content is mostly real. Telling them apart is left as an exercise to the reader.
-        This page is also a deliberate parody of every contemporary AI-startup landing
-        page, with components borrowed (lovingly) from
-        <a href="https://vorpus.github.io/performativeUI/" class="cyan" target="_blank" rel="noopener">vorpus.github.io/performativeUI</a>.
       </div>
     </div>
   </section>
 
-  <!-- Chat-mock hero (cf. performativeUI §5) -->
-  <section class="center">
-    <div class="container-narrow">
-      <div class="section-title">Live demo</div>
-      <h2 class="section-heading">Watch the AI <span class="shimmer-text">command a yacht</span> in real time</h2>
-      <p class="section-sub">
-        This demo has been pre-rendered exactly once and is therefore
-        100% reproducible. The cursor moves with unnatural smoothness.
-        Thinking pauses never exceed 800ms.
-      </p>
-      <div class="chat-mock" aria-hidden="true">
-        <div class="chat-bubble user">Write me a production-ready yacht.</div>
-        <div class="chat-bubble ai">
-          <span id="stream-output"></span><span class="caret"></span>
-        </div>
-        <div style="margin-top:10px">
-          <span class="ai-thinking" id="hero-thinking">
-            <span class="dot-spinner"></span>
-            <span id="thinking-phrase">Initializing rigging…</span>
-          </span>
-        </div>
-      </div>
-
-      <!-- Mock IDE / terminal — token-by-token reveal -->
-      <div class="terminal" aria-hidden="true">
-        <div class="terminal-bar">
-          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-          <span class="name">~/yachts/main.py — autogenerated</span>
-        </div>
-        <div class="terminal-body" id="term-body"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Before / After AI -->
-  <section>
-    <div class="container">
-      <div class="section-title">The transformation</div>
-      <h2 class="section-heading">Yachting, <span class="gradient-text">before and after</span> AI</h2>
-      <p class="section-sub">
-        Side-by-side comparison of the maritime experience, pre- and
-        post-foundation-model. The left side is included only to make the
-        right side look better. This is industry standard.
-      </p>
-      <div class="before-after">
-        <div class="ba-side before">
-          <h4>Yachting in 2009</h4>
-          <p>Memo, dated August 14: "Crew shall hoist mainsail at 0700 hrs."</p>
-          <p>Wind speed determined by licking finger.</p>
-          <p>Knot tied by hand, results inconsistent.</p>
-          <p>Lunch: tinned sardines, by candlelight.</p>
-        </div>
-        <div class="ba-side after">
-          <h4>Yachting in 2026</h4>
-          <p><b>Captain Copilot</b> drafted today's float plan in 0.4s.</p>
-          <p><b>WindLLM™</b> forecasted wind to four decimal places. Confidently.</p>
-          <p><b>KnotGPT</b> synthesized a bowline of unprecedented elegance.</p>
-          <p>Lunch: personalized via RAG over your historical sardine preferences.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- What I do — keep original cards, upgrade to glowing + tag-row -->
   <section>
     <div class="container">
       <div class="section-title">What I do</div>
-      <h2 class="section-heading">A <span class="shimmer-text">rich tapestry</span> of engineering and nautical metaphors</h2>
+      <h2 class="section-heading">A <span class="gradient-text">rich tapestry</span> of engineering and nautical metaphors</h2>
       <p class="section-sub">
         It's important to note that, in the realm of modern software engineering,
         the line between a backend service and a 42-foot sloop has never been thinner.
         Here are some of the things I delve into.
       </p>
       <div class="grid grid-3">
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill frontier">Frontier</span>
-            <span class="tag-pill beta">Beta</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Backend</span>
           <h3>Distributed Systems ⚓</h3>
           <p>Designing systems that, much like a well-anchored vessel, refuse to drift
             even when the network sea gets choppy. Python, Go, and the occasional
             apology to a database.</p>
-          <div class="flex-stat"><b>99.999%</b> uptime (allegedly)</div>
         </div>
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill soc2">SOC 2 ready</span>
-            <span class="tag-pill frontier">Enterprise-grade</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Security</span>
           <h3>Application Security 🛟</h3>
           <p>Threat modeling, deserialization gotchas, and the ever-present joy of
             telling someone their YAML loader is, in fact, a remote code execution
             primitive in a captain's hat.</p>
-          <div class="flex-stat"><b>0</b> known CVEs in this paragraph</div>
         </div>
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill early">Early access</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Platforms</span>
           <h3>Developer Experience 🧭</h3>
           <p>Internal tools, CI pipelines, and that one Bash script everyone is
             afraid to touch. I treat developer ergonomics like a navigational chart:
             kept current, or you crash.</p>
-          <div class="flex-stat"><b>12 min</b> saved per engineer, per week (synthesized)</div>
         </div>
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill waitlist">Waitlist</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Yacht-adjacent</span>
           <h3>Woodworking 🪵</h3>
           <p>Real hobby. Real wood. Tangentially yacht-shaped if you squint.
             Source of every "measure twice, cut once" metaphor I have ever inflicted
             on a code review.</p>
-          <div class="flex-stat"><b>1.4M</b> wood-tokens shaped</div>
         </div>
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill frontier">Wellness-as-a-Service</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Wellness</span>
           <h3>Yoga 🧘</h3>
           <p>The only thing on this page more grounding than a 100% test coverage
             badge. Yes, this is also where the "balance" jokes come from.</p>
-          <div class="flex-stat"><b>108</b> sun salutations / sprint</div>
         </div>
-
-        <div class="card glowing">
-          <div class="tag-row">
-            <span class="tag-pill beta">Hallucinated</span>
-            <span class="tag-pill waitlist">Fictional</span>
-          </div>
+        <div class="card">
           <span class="card-tag">Allegedly</span>
           <h3>Yachts 🛥️</h3>
           <p>The TLD says I do. The lifestyle says I do not. The AI writing this
             card says I "command a fleet of artisanal regatta-class vessels," which
             is — to be clear — a hallucination.</p>
-          <div class="flex-stat"><b>0</b> yachts (verified)</div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Hallucinated metrics — keep, but add parameter flex -->
   <section>
     <div class="container">
       <div class="section-title">Hallucinated metrics</div>
@@ -273,129 +120,9 @@ og_description: "A personal homepage that is, with great confidence, both about 
           <div class="stat-label">Knots, on a good Tuesday</div>
         </div>
       </div>
-
-      <div style="text-align:center; margin-top:18px">
-        <span class="flex-stat"><b>70B</b> nautical parameters</span>
-        <span class="flex-stat"><b>2M</b>-token regatta context window</span>
-        <span class="flex-stat"><b>4-bit</b> quantized rigging</span>
-        <span class="flex-stat">Trained on <b>10B</b> tokens of sea shanties</span>
-      </div>
     </div>
   </section>
 
-  <!-- Real-time activity feed (cf. performativeUI §13) -->
-  <section>
-    <div class="container">
-      <div class="section-title">Live operational feed</div>
-      <h2 class="section-heading">Captain Copilot is <span class="shimmer-text">underway</span></h2>
-      <p class="section-sub">
-        A real-time activity feed of fictional autonomous yacht actions. Streaming
-        from a tireless on-call AI maritime officer. Nothing here is real. The
-        feed loops every 32 seconds.
-      </p>
-      <div class="activity-feed">
-        <ul id="activity-list">
-          <li><span class="ts">just now</span><span class="who" style="background:linear-gradient(135deg,#a855f7,#ec4899)"></span><span><span class="verb">Drafted</span> float plan for tomorrow's regatta</span></li>
-          <li><span class="ts">12s ago</span><span class="who" style="background:linear-gradient(135deg,#06b6d4,#6366f1)"></span><span><span class="verb">Re-trimmed</span> mainsail based on RAG over wind history</span></li>
-          <li><span class="ts">1m ago</span><span class="who" style="background:linear-gradient(135deg,#f59e0b,#ec4899)"></span><span><span class="verb">Synthesized</span> a bowline. Five-star elegance score.</span></li>
-          <li><span class="ts">3m ago</span><span class="who" style="background:linear-gradient(135deg,#10a37f,#06b6d4)"></span><span><span class="verb">Updated</span> CRM with new "lead" (a passing sailboat)</span></li>
-          <li><span class="ts">6m ago</span><span class="who" style="background:linear-gradient(135deg,#a855f7,#06b6d4)"></span><span><span class="verb">Generated</span> haiku about port-tack starboard-tack etiquette</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing — three tiers, glowing Pro -->
-  <section>
-    <div class="container">
-      <div class="section-title">Pricing</div>
-      <h2 class="section-heading">Simple, <span class="gradient-text">transparent</span> credit-based pricing</h2>
-      <p class="section-sub">
-        Pay for Knot Credits™. Each Knot Credit corresponds to roughly 1.42
-        thoughts, depending on tide. Conversion to USD is left intentionally
-        unclear; this is industry standard. Naty does not actually sell anything.
-      </p>
-
-      <div class="pricing">
-        <div class="price-card">
-          <h4>Dinghy</h4>
-          <div class="price">$0 <small>/mo</small></div>
-          <div class="unit">100 Knot Credits™ included</div>
-          <ul>
-            <li>Read the blog</li>
-            <li>One (1) yacht hallucination</li>
-            <li>Community support (you, alone, on Discord)</li>
-            <li>"Powered by Naty" watermark</li>
-          </ul>
-          <a class="btn btn-ghost" href="/blog/">Get started</a>
-        </div>
-
-        <div class="price-card featured">
-          <span class="ribbon">✨ Most popular</span>
-          <h4>Pro Yacht</h4>
-          <div class="price">$420 <small>/mo</small></div>
-          <div class="unit">10,000 Knot Credits™ + priority synthesis</div>
-          <ul>
-            <li>Everything in Dinghy</li>
-            <li>Unlimited yacht hallucinations</li>
-            <li>2M-token nautical context window</li>
-            <li>Captain Copilot™ with custom personas</li>
-            <li>No watermark (we put a sparkle instead)</li>
-          </ul>
-          <a class="btn btn-glow" href="/about/">✨ Start free trial</a>
-        </div>
-
-        <div class="price-card">
-          <h4>Fleet</h4>
-          <div class="price">Talk to "sales"</div>
-          <div class="unit">Custom Knot Credit allocation</div>
-          <ul>
-            <li>Everything in Pro Yacht</li>
-            <li>Dedicated harbormaster</li>
-            <li>SOC 2-shaped artifacts</li>
-            <li>On-prem deployment (your literal harbor)</li>
-            <li>SLA: 99.9% wind</li>
-          </ul>
-          <a class="btn btn-ghost" href="mailto:naty.harary@gmail.com">Contact us</a>
-        </div>
-      </div>
-
-      <div class="credits-calc">
-        <div class="convo">
-          <span>You'd like to think about <b id="cc-thoughts">1,420</b> thoughts</span>
-          <span>≈ <b id="cc-credits">1,000</b> Knot Credits™</span>
-          <span>≈ <b id="cc-usd">$42.00</b></span>
-        </div>
-        <input type="range" min="1" max="100" value="20" id="cc-range" aria-label="Credits slider">
-        <div style="font-size:12px; color:var(--text-faint); text-align:center">
-          Pricing intentionally opaque. This calculator is decorative.
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Investor / founder name-drop -->
-  <section>
-    <div class="container">
-      <div class="section-title">Backed by</div>
-      <h2 class="section-heading">A cap table the model is <span class="gradient-text">extremely proud of</span></h2>
-      <p class="section-sub">
-        These individuals have not invested. They are not aware of this page.
-        Their inclusion is purely vibe-based, in keeping with industry norms.
-      </p>
-      <div class="investors">
-        <div class="investor"><div class="headshot">AK</div><div class="iname">A. Kraken</div><div class="ititle">Partner, Tentacle Capital</div></div>
-        <div class="investor"><div class="headshot">JS</div><div class="iname">J. Shanty</div><div class="ititle">Solo angel, ex-Buoy Labs</div></div>
-        <div class="investor"><div class="headshot">MB</div><div class="iname">M. Buoyhardt</div><div class="ititle">GP, Mariner Ventures</div></div>
-        <div class="investor"><div class="headshot">HG</div><div class="iname">H. Gale</div><div class="ititle">Founder, WindLLM</div></div>
-        <div class="investor"><div class="headshot">CS</div><div class="iname">C. Salt</div><div class="ititle">Operator-in-residence</div></div>
-        <div class="investor"><div class="headshot">RS</div><div class="iname">R. Starboard</div><div class="ititle">CTO, KrakenOps</div></div>
-        <div class="investor"><div class="headshot">JT</div><div class="iname">J. Tidewell</div><div class="ititle">Ex-Anchor, Compass.so</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GitHub repos — keep, frame as a "harbor" -->
   <section>
     <div class="container">
       <div class="section-title">From the GitHub harbor</div>
@@ -411,23 +138,9 @@ og_description: "A personal homepage that is, with great confidence, both about 
       <p class="text-dim mt-4 fineprint">
         Want everything? <a href="https://github.com/natyharary?tab=repositories" class="cyan">View all repositories on GitHub →</a>
       </p>
-
-      <div class="trust-row">
-        <span class="trust-badge"><span class="shield"></span> Powered by Claude</span>
-        <span class="trust-badge"><span class="shield"></span> GPT-compatible</span>
-        <span class="trust-badge"><span class="shield"></span> Gemini-curious</span>
-        <span class="trust-badge"><span class="shield"></span> SOC 2 (in spirit)</span>
-        <span class="trust-badge"><span class="shield"></span> GDPR-aware</span>
-        <span class="trust-badge"><span class="shield"></span> HIPAA-adjacent</span>
-        <span class="trust-badge"><span class="shield"></span> MCP-ready</span>
-      </div>
-      <p class="changelog-brag" style="justify-content:center; display:flex">
-        ✨ <b>Shipped 47 features</b> in the last 30 days (this counter is also synthesized)
-      </p>
     </div>
   </section>
 
-  <!-- Quick links — keep, frame as marina -->
   <section>
     <div class="container">
       <div class="section-title">Quick links</div>
@@ -446,171 +159,12 @@ og_description: "A personal homepage that is, with great confidence, both about 
         <li><a href="https://github.com/natyharary/natyharary.github.io" target="_blank" rel="noopener">This site's source <span class="arrow">↗</span></a></li>
         <li><a href="mailto:naty.harary@gmail.com">Email me <span class="arrow">→</span></a></li>
       </ul>
-
-      <div style="margin-top:24px; text-align:center">
-        <a class="discord-badge" href="#" onclick="event.preventDefault()">
-          <span class="gem">◆</span> Join 10,247+ in the (imaginary) Discord
-        </a>
-      </div>
     </div>
   </section>
 
 <script>
-  // ----- Token-by-token streaming text in the chat-mock -----
-  (function streamChat() {
-    const out = document.getElementById('stream-output');
-    if (!out) return;
-    const text = "Of course. I have synthesized a 42-foot ketch with auth, billing, " +
-                 "a Postgres CRM, and a sail trimmed via gradient descent. Estimated " +
-                 "build time: 0.8 seconds. Estimated tokens: 1,420. Estimated yacht " +
-                 "ownership by Naty: still zero. ";
-    const tokens = text.split(/(\s+)/);
-    let i = 0;
-    function next() {
-      if (i >= tokens.length) {
-        setTimeout(() => { out.textContent = ''; i = 0; setTimeout(next, 800); }, 4200);
-        return;
-      }
-      const span = document.createElement('span');
-      span.className = 'tok';
-      span.textContent = tokens[i];
-      out.appendChild(span);
-      i++;
-      setTimeout(next, 60 + Math.random() * 60);
-    }
-    next();
-  })();
-
-  // ----- "AI is thinking…" cycling phrases -----
-  (function cycleThinking() {
-    const el = document.getElementById('thinking-phrase');
-    if (!el) return;
-    const phrases = [
-      'Initializing rigging…',
-      'Consulting tide tables…',
-      'Synthesizing mainsail…',
-      'Tokenizing knots…',
-      'Drawing wake (vectorized)…',
-      'Aligning to maritime constitution…',
-      'Streaming sea shanty…',
-    ];
-    let i = 0;
-    setInterval(() => { i = (i + 1) % phrases.length; el.textContent = phrases[i]; }, 1200);
-  })();
-
-  // ----- Mock IDE: write code line-by-line, with blinking caret -----
-  (function typeTerminal() {
-    const body = document.getElementById('term-body');
-    if (!body) return;
-    const lines = [
-      { html: '<span class="com"># yachts/main.py — autogenerated, please do not edit</span>' },
-      { html: '<span class="kw">from</span> yachts <span class="kw">import</span> Yacht, Sail, Knot' },
-      { html: '<span class="kw">from</span> ai <span class="kw">import</span> Captain  <span class="com"># powered by ✨</span>' },
-      { html: '' },
-      { html: '<span class="kw">def</span> <span class="prompt">build_yacht</span>(<span class="kw">prompt</span>: <span class="kw">str</span>) -&gt; Yacht:' },
-      { html: '    captain = Captain(model=<span class="str">"claude-opus-frontier"</span>)' },
-      { html: '    plan    = captain.synthesize(prompt, k=<span class="str">"42-foot ketch"</span>)' },
-      { html: '    <span class="kw">return</span> Yacht.from_plan(plan).with_sail(Sail.MAIN)' },
-      { html: '' },
-      { html: '<span class="prompt">&gt;&gt;&gt;</span> build_yacht(<span class="str">"yacht, but for me"</span>)' },
-      { html: '<span class="com">Yacht(name=&quot;The S.S. Allegorical&quot;, owners=0, knots=42)</span>' },
-    ];
-    let lineIdx = 0;
-    let charIdx = 0;
-    let current = document.createElement('div');
-    body.appendChild(current);
-    const caret = document.createElement('span');
-    caret.className = 'caret';
-    body.appendChild(caret);
-
-    function tick() {
-      if (lineIdx >= lines.length) {
-        // restart after a beat
-        setTimeout(() => {
-          body.textContent = '';
-          current = document.createElement('div');
-          body.appendChild(current);
-          body.appendChild(caret);
-          lineIdx = 0; charIdx = 0;
-          tick();
-        }, 4500);
-        return;
-      }
-      const line = lines[lineIdx].html;
-      // Just slam in the whole line (HTML-rich) but pace by line
-      current.innerHTML = line || '&nbsp;';
-      lineIdx++;
-      current = document.createElement('div');
-      body.insertBefore(current, caret);
-      setTimeout(tick, 180 + Math.random() * 120);
-    }
-    tick();
-  })();
-
-  // ----- Credits calculator (decorative) -----
-  (function creditsCalc() {
-    const range = document.getElementById('cc-range');
-    if (!range) return;
-    const t = document.getElementById('cc-thoughts');
-    const c = document.getElementById('cc-credits');
-    const u = document.getElementById('cc-usd');
-    function update() {
-      const v = Number(range.value);
-      const credits = v * 50;
-      const thoughts = Math.round(credits * 1.42);
-      const usd = (credits * 0.042).toFixed(2);
-      t.textContent = thoughts.toLocaleString();
-      c.textContent = credits.toLocaleString();
-      u.textContent = '$' + Number(usd).toLocaleString(undefined, { minimumFractionDigits: 2 });
-    }
-    range.addEventListener('input', update);
-    update();
-  })();
-
-  // ----- Activity feed: rotate the timestamps + prepend new lines -----
-  (function activityFeed() {
-    const list = document.getElementById('activity-list');
-    if (!list) return;
-    const actions = [
-      ['Drafted',     'a sea shanty about idempotency'],
-      ['Re-tied',     'the spinnaker halyard (with reasoning)'],
-      ['Forecasted',  'wind to seven decimal places'],
-      ['Synthesized', 'a bowline. Elegance: 5/5.'],
-      ['Routed',      'the bilge pump through MCP'],
-      ['Generated',   'a regatta strategy in 0.4s'],
-      ['Hallucinated','a 42-foot ketch on Naty\'s behalf'],
-      ['Updated',     'CRM with new lead: "a passing seagull"'],
-    ];
-    const grads = [
-      'linear-gradient(135deg,#a855f7,#ec4899)',
-      'linear-gradient(135deg,#06b6d4,#6366f1)',
-      'linear-gradient(135deg,#f59e0b,#ec4899)',
-      'linear-gradient(135deg,#10a37f,#06b6d4)',
-    ];
-    setInterval(() => {
-      const li = document.createElement('li');
-      const [verb, rest] = actions[Math.floor(Math.random() * actions.length)];
-      const grad = grads[Math.floor(Math.random() * grads.length)];
-      li.innerHTML = `<span class="ts">just now</span>` +
-                     `<span class="who" style="background:${grad}"></span>` +
-                     `<span><span class="verb">${verb}</span> ${rest}</span>`;
-      list.insertBefore(li, list.firstChild);
-      // Re-stamp older entries
-      Array.from(list.children).forEach((el, idx) => {
-        const ts = el.querySelector('.ts');
-        if (!ts) return;
-        if (idx === 0) ts.textContent = 'just now';
-        else if (idx === 1) ts.textContent = '12s ago';
-        else if (idx === 2) ts.textContent = '47s ago';
-        else if (idx === 3) ts.textContent = '2m ago';
-        else if (idx === 4) ts.textContent = '5m ago';
-        else ts.textContent = (idx * 3) + 'm ago';
-      });
-      while (list.children.length > 6) list.removeChild(list.lastChild);
-    }, 3800);
-  })();
-
-  // ----- Hydrate the GitHub repos section (unchanged behavior) -----
+  // Hydrate the GitHub repos section. If the API is rate-limited or offline,
+  // we fall back to the link in the heading. No keys, no auth, public data only.
   (async function loadRepos() {
     const target = document.getElementById('repos');
     try {

@@ -15,10 +15,7 @@
 </head>
 <body>
 
-<div class="aurora" aria-hidden="true"></div>
-
 <div class="ai-banner">
-  <span class="ship-pill">✨ Just shipped</span>
   <span>{{ page.banner | default: site.default_banner }}</span>
 </div>
 
@@ -80,97 +77,8 @@
   </div>
 </footer>
 
-<!-- Floating "Talk to the Captain" chat — the bot's existence IS the marketing artifact -->
-<div class="captain-fab" id="captainFab" aria-label="Talk to the Captain">
-  <span class="fab-label">Talk to the Captain ✨</span>
-  <button class="fab-btn" type="button" id="captainFabBtn" aria-expanded="false">⛵</button>
-  <div class="fab-panel" role="dialog" aria-label="Captain copilot">
-    <div class="fab-panel-head">
-      <span>Captain Copilot™ <span class="tag-pill beta" style="font-size:9px">Beta</span></span>
-      <button class="close-x" type="button" id="captainClose" aria-label="Close">×</button>
-    </div>
-    <div class="fab-panel-body" id="captainBody">
-      <div class="chat-bubble ai">
-        Ahoy. I'm an AI fine-tuned exclusively on the contents of this landing page.
-        Ask me anything — about Naty, the yacht (allegorical), or the weather in
-        a fictional regatta.
-      </div>
-    </div>
-    <form class="fab-panel-input" id="captainForm">
-      <input type="text" id="captainInput" placeholder="Ask the captain…" autocomplete="off">
-      <button type="submit">Send ✨</button>
-    </form>
-  </div>
-</div>
-
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Captain Copilot™ — entirely cosmetic, like everything else here.
-  (function () {
-    const fab = document.getElementById('captainFab');
-    const btn = document.getElementById('captainFabBtn');
-    const close = document.getElementById('captainClose');
-    const form = document.getElementById('captainForm');
-    const input = document.getElementById('captainInput');
-    const body = document.getElementById('captainBody');
-
-    const replies = [
-      "I have hallucinated a 42-foot ketch on your behalf. Smooth sailing.",
-      "According to my training data (this webpage), the answer is: yes, but also no.",
-      "Let me consult the bilge logs… ✨ Done. The bilge logs say to keep going.",
-      "That's a great question. I'd answer it, but I'm only fine-tuned on yacht puns.",
-      "Per our 2-million-token nautical context window: aye aye.",
-      "Synthesizing a regatta-grade response… ✨ Have you considered woodworking?",
-    ];
-
-    btn.addEventListener('click', () => {
-      const open = fab.classList.toggle('open');
-      btn.setAttribute('aria-expanded', String(open));
-      if (open) setTimeout(() => input.focus(), 50);
-    });
-    close.addEventListener('click', () => {
-      fab.classList.remove('open');
-      btn.setAttribute('aria-expanded', 'false');
-    });
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const q = input.value.trim();
-      if (!q) return;
-      const u = document.createElement('div');
-      u.className = 'chat-bubble user';
-      u.textContent = q;
-      body.appendChild(u);
-      input.value = '';
-
-      const thinking = document.createElement('div');
-      thinking.className = 'ai-thinking';
-      thinking.innerHTML = '<span class="dot-spinner"></span><span>Charting course…</span>';
-      const wrap = document.createElement('div');
-      wrap.style.padding = '4px 0';
-      wrap.appendChild(thinking);
-      body.appendChild(wrap);
-      body.scrollTop = body.scrollHeight;
-
-      const phrases = ['Charting course…', 'Consulting tide tables…', 'Hoisting mainsail…', 'Synthesizing…'];
-      let i = 0;
-      const cycle = setInterval(() => {
-        i = (i + 1) % phrases.length;
-        thinking.lastChild.textContent = phrases[i];
-      }, 700);
-
-      setTimeout(() => {
-        clearInterval(cycle);
-        wrap.remove();
-        const a = document.createElement('div');
-        a.className = 'chat-bubble ai';
-        a.textContent = replies[Math.floor(Math.random() * replies.length)];
-        body.appendChild(a);
-        body.scrollTop = body.scrollHeight;
-      }, 1800);
-    });
-  })();
 </script>
 
 </body>
